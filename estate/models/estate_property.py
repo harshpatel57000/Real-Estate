@@ -16,4 +16,5 @@ class EstateProperty(models.Model):
     facades = fields.Integer(string='Facades')
     garage = fields.Boolean(string='Garage')
     garden = fields.Boolean(string='Garden')
-    harsh = fields.Boolean(string='Harsh')
+
+    property_type_id = fields.Many2one('estate.property.type', string='Property Type')

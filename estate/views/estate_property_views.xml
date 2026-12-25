@@ -27,6 +27,7 @@
                     <group>
                         <group>
                             <field name="name"/>
+                            <field name="property_type_id"/>
                             <field name="description"/>
                             <field name="postcode"/>
                             <field name="date_availability"/>
@@ -39,7 +40,6 @@
                             <field name="facades"/>
                             <field name="garage"/>
                             <field name="garden"/>
-                            <field name="harsh"/>
                         </group>
                     </group>
                 </sheet>
